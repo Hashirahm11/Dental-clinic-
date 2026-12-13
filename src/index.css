@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "./styles/variables.css";
+@import "./styles/global.css";
+@import "./styles/responsive.css";
+
+@theme {
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-sage: var(--surface-sage);
+  --color-surface-sage-tint: var(--surface-sage-tint);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-footer: var(--surface-footer);
+
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-subtle: var(--muted-subtle);
+  --color-foreground-inverse: var(--foreground-inverse);
+  --color-muted-inverse: var(--muted-inverse);
+  --color-subtle-inverse: var(--subtle-inverse);
+
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-warm: var(--accent-warm);
+  --color-accent-warm-strong: var(--accent-warm-strong);
+  --color-accent-warm-ink: var(--accent-warm-ink);
+
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-border-sage: var(--border-sage);
+  --color-border-sage-strong: var(--border-sage-strong);
+  --color-border-footer: var(--border-footer);
+  --color-border-footer-subtle: var(--border-footer-subtle);
+
+  --color-error: var(--error);
+  --color-error-bg: var(--error-bg);
+}

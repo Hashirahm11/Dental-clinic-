@@ -1,0 +1,891 @@
+# MASTER DEVELOPMENT PROMPT — PREMIUM DENTAL CLINIC WEBSITE
+
+## 1. Project Overview
+
+Act as a senior frontend developer, professional UI/UX designer, and digital agency creative director.
+
+Build a complete, enterprise-quality, premium dental clinic website using **React.js**. This must be a polished, realistic website for a modern dental practice, suitable for presenting to an actual dental clinic as a professional portfolio project or client proposal.
+
+The website must feel like it was designed by an experienced web design agency. Do not produce a generic AI-looking website with repetitive layouts, excessive gradients, random animations, oversized headings, or identical cards throughout.
+
+### Core requirements
+
+- React.js frontend only.
+- Vite development environment.
+- Fully responsive desktop, tablet, and mobile layouts.
+- 9 complete website pages.
+- Each page must contain approximately 7–10 meaningful content sections.
+- Professional dental-related photography throughout the website.
+- Multiple dental services with dedicated pages.
+- Functional navigation, buttons, dropdowns, tabs, accordions, and forms.
+- Reusable, well-organized React components.
+- Professional SEO-friendly page structure.
+- No backend, database, or authentication system.
+- Final deliverable must be a complete ZIP project.
+- The project must run locally using `npm install` followed by `npm run dev`.
+
+Use TypeScript with React if appropriate. Keep the project frontend-only.
+
+---
+
+# 2. Website Brand & Visual Direction
+
+Create an original premium dental clinic identity.
+
+Suggested demo brand: **Aurelia Dental Studio**
+
+The branding should communicate:
+
+- Professional dental expertise.
+- Trust and patient comfort.
+- Cleanliness and hygiene.
+- Modern dental technology.
+- Premium patient experience.
+- Friendly, welcoming healthcare.
+
+The clinic name, logo, contact details, services, and other business information should be easy to customize from a central configuration file.
+
+### Visual design direction
+
+Use a sophisticated and calm visual identity.
+
+Suggested color palette:
+
+- Warm ivory: `#F8F7F2`
+- Clean white: `#FFFFFF`
+- Deep forest green: `#234A43`
+- Muted sage: `#DCE7DF`
+- Charcoal: `#262D2B`
+- Warm champagne accent: `#C4A77D`
+
+Use these as starting points and refine them consistently.
+
+### Typography
+
+Use a premium typography combination:
+
+- Elegant serif typography for selected large headings.
+- Modern sans-serif typography for body text, navigation, labels, and buttons.
+- Strong visual hierarchy.
+- Comfortable line heights.
+- Excellent readability.
+
+Use Google Fonts or another reliable free font source.
+
+### Design references and inspiration
+
+Take visual inspiration from premium private dental practices, boutique healthcare brands, and modern cosmetic dentistry websites.
+
+The final result should have:
+
+- Generous whitespace.
+- Beautiful editorial layouts.
+- Sophisticated image compositions.
+- Carefully designed service cards.
+- Subtle borders and shadows.
+- Balanced proportions.
+- Beautifully aligned content.
+- Professional navigation.
+- Consistent spacing.
+- Thoughtful hover interactions.
+
+Avoid:
+
+- Excessive blue gradients.
+- Neon colors.
+- Glassmorphism everywhere.
+- Too many rounded cards.
+- Identical two-column sections.
+- Repeating the same hero layout on every page.
+- Excessive animations.
+- Emoji-based interfaces.
+- Generic AI-generated illustrations.
+- Unnecessary decorative elements.
+
+Every page should have its own visual identity while remaining consistent with the overall brand.
+
+---
+
+# 3. REAL PHOTOGRAPHY — EXTREMELY IMPORTANT
+
+Photography is one of the most important parts of this project.
+
+**Do not build a text-heavy website with a few random pictures.**
+
+Use genuine, high-quality dental and healthcare photography throughout the entire website.
+
+### Free image sources
+
+Use professionally licensed free images from:
+
+1. Unsplash — https://unsplash.com/
+2. Pexels — https://www.pexels.com/
+3. Other reputable free photography libraries where licensing allows use.
+
+### Photography requirements
+
+Find suitable real photographs for different sections, including:
+
+- Modern dental clinics.
+- Professional dentists treating patients.
+- Dental consultations.
+- Dental examination rooms.
+- Dental chairs and modern equipment.
+- Cosmetic dentistry.
+- Teeth whitening.
+- Dental implants.
+- Orthodontic treatment.
+- Clear aligners.
+- Dental braces.
+- Dental hygiene procedures.
+- Dental X-rays and digital scanning.
+- Smiling patients.
+- Professional dental teams.
+- Welcoming reception areas.
+- Modern clinic interiors.
+
+### Image implementation rules
+
+1. Every major content section must include a relevant visual or photographic element.
+2. Use different photographs for different services and sections.
+3. Do not reuse the same hero image across multiple pages.
+4. Do not use unrelated healthcare photographs.
+5. Avoid low-quality, blurry, distorted, or obviously artificial images.
+6. Use professional photography rather than generic illustrations.
+7. Use appropriate image aspect ratios and carefully designed crops.
+8. Apply `object-fit: cover` where appropriate.
+9. Use subtle overlays only when they improve readability.
+10. Provide descriptive alt text for meaningful images.
+11. Add lazy loading to images below the fold.
+12. Optimize image dimensions and file sizes.
+
+Prefer downloading selected images into the project's `public/images/` directory instead of relying entirely on external image URLs.
+
+Organize images into meaningful folders, for example:
+
+- `/images/hero/`
+- `/images/clinic/`
+- `/images/services/`
+- `/images/team/`
+- `/images/patients/`
+- `/images/technology/`
+
+Aim for approximately 40–50 distinct, carefully selected photographs across the website, with more where the design genuinely benefits from them.
+
+Maintain an image source and licensing reference in the README.
+
+If a source image cannot be verified or downloaded, find a suitable alternative. Never silently replace real photography with random gradients or blank placeholders.
+
+---
+
+# 4. WEBSITE STRUCTURE — 9 COMPLETE PAGES
+
+Develop the following nine pages.
+
+Every page should have approximately 7–10 substantial content sections, excluding the shared header and footer.
+
+## PAGE 1 — HOME
+
+Route: `/`
+
+The homepage must immediately communicate trust, quality, and the clinic's dental expertise.
+
+### Section 1: Premium Hero
+
+Create an elegant, high-impact hero section.
+
+Include:
+- Strong headline about confident, healthy smiles.
+- Short supporting description.
+- Primary CTA: Book an Appointment.
+- Secondary CTA: Explore Our Treatments.
+- Large authentic dental clinic or dentist-patient photograph.
+- Premium image composition.
+- Small trust indicator or clinic detail.
+
+Avoid generic centered hero layouts. Experiment with an editorial two-column composition.
+
+### Section 2: Clinic Trust Indicators
+
+Show important clinic information such as:
+- Experienced dental team.
+- Modern facilities.
+- Patient-focused care.
+- Comprehensive dental services.
+
+Use refined typography and small visual details rather than excessive decorative cards.
+
+Do not invent actual awards, certifications, patient numbers, or years of experience.
+
+### Section 3: Featured Dental Treatments
+
+Show the most important services:
+
+- Dental Implants.
+- Teeth Whitening.
+- Cosmetic Dentistry.
+- Orthodontics.
+- Root Canal Treatment.
+- Dental Crowns.
+- Preventive Dentistry.
+- Pediatric Dentistry.
+
+Each service should include:
+- Relevant photograph.
+- Service title.
+- Short description.
+- Learn More link.
+
+Use a carefully designed responsive grid or editorial image cards.
+
+### Section 4: Meet Your Dental Team
+
+Include:
+- Professional dentist photographs.
+- Names as editable sample information.
+- Dental specialties.
+- Short biographies.
+- View Our Team CTA.
+
+Do not invent real qualifications or professional registrations.
+
+### Section 5: Why Choose Our Clinic?
+
+Highlight:
+- Modern dental equipment.
+- Personalized treatment plans.
+- Comfortable environment.
+- Patient-centered approach.
+- Focus on preventive care.
+
+Use a different photographic composition, not another copy of the previous card layout.
+
+### Section 6: Modern Technology
+
+Showcase:
+- Digital dental scanning.
+- Advanced imaging.
+- Modern treatment rooms.
+- Contemporary dental equipment.
+
+Use large photographs with explanatory content.
+
+### Section 7: Patient Experience
+
+Show how patients can expect to move through the clinic:
+
+1. Initial consultation.
+2. Dental examination.
+3. Personalized treatment plan.
+4. Treatment and follow-up.
+
+Use elegant process design with relevant real visuals.
+
+### Section 8: Appointment CTA
+
+Create a visually striking appointment section.
+
+Include:
+- Short appointment invitation.
+- Book Appointment button.
+- Contact information placeholder.
+- Appropriate dental clinic photograph.
+
+---
+
+## PAGE 2 — ABOUT US
+
+Route: `/about`
+
+This page should communicate the clinic's philosophy, personality, professional approach, and environment.
+
+### Section 1: About Hero
+Large professional dental clinic photograph, page title, introduction, and breadcrumb.
+
+### Section 2: Our Story
+Explain the clinic's purpose and commitment to quality dental care.
+
+### Section 3: Our Mission and Values
+Show patient comfort, professional care, transparency, and preventive dentistry.
+
+### Section 4: Meet Our Dental Professionals
+Show individual dentist portraits, editable names, specialties, and biographies.
+
+### Section 5: Our Clinic Environment
+Use real photographs of reception areas, treatment rooms, interiors, and patient spaces.
+
+### Section 6: Technology and Patient Care
+Explain how modern equipment supports dental examinations and treatment planning.
+
+### Section 7: Our Commitment to Patients
+Create a meaningful visual section explaining the patient experience and personalized approach, followed by an appointment CTA.
+
+---
+
+## PAGE 3 — DENTAL SERVICES
+
+Route: `/services`
+
+This is the main service directory.
+
+Create a comprehensive, professional overview of all clinic treatments.
+
+### Section 1: Services Hero
+A premium introduction with an authentic dental treatment photograph.
+
+### Section 2: General Dentistry
+Include:
+- Dental examinations.
+- Teeth cleaning.
+- Fillings.
+- Preventive care.
+
+### Section 3: Cosmetic Dentistry
+Include:
+- Teeth whitening.
+- Dental veneers.
+- Composite bonding.
+- Smile enhancement.
+
+### Section 4: Restorative Dentistry
+Include:
+- Dental implants.
+- Dental crowns.
+- Dental bridges.
+- Dentures.
+
+### Section 5: Orthodontics
+Include:
+- Traditional braces.
+- Clear aligners.
+- Bite correction consultations.
+
+### Section 6: Specialized Treatments
+Include:
+- Root canal treatment.
+- Gum care.
+- Wisdom tooth assessment.
+- Pediatric dentistry.
+
+### Section 7: Our Treatment Approach
+Explain consultation, diagnosis, treatment planning, and follow-up.
+
+### Section 8: Service FAQs and Appointment CTA
+Include interactive FAQs and a prominent appointment button.
+
+Every category must have appropriate dental photography and a link to its relevant dedicated service page where available.
+
+---
+
+## PAGE 4 — DENTAL IMPLANTS
+
+Route: `/services/dental-implants`
+
+Create a dedicated, informative dental implant page.
+
+### Section 1: Dental Implants Hero
+Use professional implant-related photography with an informative heading and consultation CTA.
+
+### Section 2: Understanding Dental Implants
+Explain what dental implants are in accessible language.
+
+### Section 3: Who May Benefit?
+Present appropriate general information about tooth replacement and the importance of an individual assessment.
+
+### Section 4: Implant Treatment Process
+Create a visual step-by-step process:
+
+- Initial consultation.
+- Clinical assessment.
+- Treatment planning.
+- Implant procedure.
+- Restoration and follow-up.
+
+### Section 5: Modern Planning and Technology
+Display relevant scanning, imaging, and dental equipment photographs.
+
+### Section 6: Recovery and Aftercare
+Provide general educational information and explain why following the treating dentist's instructions matters.
+
+### Section 7: Frequently Asked Questions
+Create a polished accordion with useful patient questions.
+
+End the page with a strong consultation CTA.
+
+---
+
+## PAGE 5 — COSMETIC DENTISTRY
+
+Route: `/services/cosmetic-dentistry`
+
+This page should feel visually elegant and focus on smile aesthetics.
+
+### Section 1: Cosmetic Dentistry Hero
+Use a professional smiling-patient photograph and premium editorial layout.
+
+### Section 2: Smile Assessment
+Explain personalized consultations and assessment.
+
+### Section 3: Professional Teeth Whitening
+Display suitable photographs and explain the general treatment process.
+
+### Section 4: Porcelain Veneers
+Explain the treatment, common considerations, and consultation process.
+
+### Section 5: Composite Bonding
+Show relevant close-up dental photography and explain the treatment.
+
+### Section 6: Smile Design and Planning
+Include digital planning and consultation visuals.
+
+### Section 7: Frequently Asked Questions and Consultation CTA
+Add relevant FAQs and an attractive booking section.
+
+Important: Do not create fabricated before-and-after patient results or present stock images as actual treatment outcomes.
+
+---
+
+## PAGE 6 — ORTHODONTICS
+
+Route: `/services/orthodontics`
+
+Create a dedicated orthodontic treatment page.
+
+### Section 1: Orthodontics Hero
+Use a professional orthodontic photograph and clear treatment message.
+
+### Section 2: Understanding Orthodontic Treatment
+Explain how orthodontics helps assess and manage tooth alignment and bite concerns.
+
+### Section 3: Traditional Dental Braces
+Use relevant photographs and explain the general process.
+
+### Section 4: Clear Aligners
+Feature genuine clear-aligner photography with a premium layout.
+
+### Section 5: Initial Consultation and Assessment
+Explain how patients receive an individual treatment assessment.
+
+### Section 6: Treatment Journey
+Create a visual journey showing consultation, planning, treatment, and follow-up.
+
+### Section 7: Orthodontic FAQs and Appointment CTA
+Include an accordion and prominent consultation button.
+
+---
+
+## PAGE 7 — GENERAL & PREVENTIVE DENTISTRY
+
+Route: `/services/general-dentistry`
+
+This page should cover everyday dental care and family dentistry.
+
+### Section 1: General Dentistry Hero
+Use a real dentist-patient photograph.
+
+### Section 2: Routine Dental Examinations
+Explain why regular dental checkups are important.
+
+### Section 3: Professional Teeth Cleaning
+Use genuine hygiene and cleaning-related imagery.
+
+### Section 4: Dental Fillings and Restorations
+Explain general restorative treatment options.
+
+### Section 5: Root Canal Treatment
+Provide accessible educational information and relevant photographs.
+
+### Section 6: Gum Health and Prevention
+Cover preventive care and general gum-health information.
+
+### Section 7: Children's and Family Dentistry
+Use welcoming, appropriate family dentistry photographs.
+
+### Section 8: Dental Care FAQs and Booking CTA
+Add interactive FAQs and an appointment invitation.
+
+---
+
+## PAGE 8 — PATIENT RESOURCES
+
+Route: `/patient-resources`
+
+Create a helpful information hub for existing and new patients.
+
+### Section 1: Patient Resources Hero
+Welcoming clinic photograph and introduction.
+
+### Section 2: Your First Visit
+Explain what a new patient can generally expect.
+
+### Section 3: Preparing for Your Appointment
+Provide practical preparation information.
+
+### Section 4: Treatment and Aftercare Resources
+Use distinct visual cards linking to educational aftercare topics.
+
+### Section 5: Frequently Asked Questions
+Create categorized, searchable or collapsible FAQs.
+
+### Section 6: Payment and Insurance Information
+Provide editable general information without inventing accepted insurers, financing partners, or actual prices.
+
+### Section 7: Patient Support
+Show relevant contact options and an appointment CTA.
+
+Include a clearly written disclaimer that educational information does not replace advice from a qualified dental professional.
+
+---
+
+## PAGE 9 — CONTACT & BOOK APPOINTMENT
+
+Route: `/contact`
+
+This page must make it extremely easy for visitors to contact the clinic.
+
+### Section 1: Contact Hero
+Use a welcoming photograph and clear contact message.
+
+### Section 2: Appointment Request Form
+Create an elegant appointment form with:
+
+- Full name.
+- Email address.
+- Phone number.
+- Preferred appointment date.
+- Preferred time.
+- Dental service selection.
+- Message.
+- Submit button.
+
+Add client-side form validation and clear error messages.
+
+Since this is a frontend-only project, do not claim an appointment is confirmed. Show a clear message that the request has been prepared or received in the demo interface, subject to actual clinic confirmation.
+
+### Section 3: Contact Information
+Display editable placeholders for:
+
+- Clinic telephone.
+- Email address.
+- Physical address.
+- WhatsApp contact.
+
+### Section 4: Clinic Opening Hours
+Create a professional weekly opening-hours design. Keep all times editable.
+
+### Section 5: Location and Directions
+Provide a location section with a map placeholder or an appropriately configured map embed once real clinic details are available.
+
+Do not invent an actual clinic address.
+
+### Section 6: What Happens After Booking?
+Explain the general appointment-request process visually.
+
+### Section 7: Contact FAQs and Final CTA
+Include useful questions about booking and contacting the clinic.
+
+---
+
+# 5. GLOBAL HEADER AND FOOTER
+
+Create a premium shared header across all nine pages.
+
+### Header
+
+Include:
+
+- Custom dental logo and brand name.
+- Home.
+- About.
+- Services dropdown.
+- Patient Resources.
+- Contact.
+- Prominent Book Appointment button.
+
+Services dropdown should contain links to the dedicated treatment pages.
+
+Header behavior:
+- Sticky header where appropriate.
+- Clean desktop navigation.
+- Functional mobile hamburger menu.
+- Smooth mobile navigation.
+- Accessible keyboard interactions.
+- Proper active page indication.
+
+### Footer
+
+Design a comprehensive footer containing:
+
+- Clinic logo.
+- Short clinic introduction.
+- Quick navigation.
+- Dental services.
+- Contact details.
+- Opening hours.
+- Social media links.
+- Privacy Policy.
+- Terms and Conditions.
+- Copyright statement.
+
+Create separate Privacy Policy and Terms of Use pages only if needed, or provide appropriate editable sections/links without pretending that legal copy has been professionally reviewed.
+
+---
+
+# 6. FUNCTIONAL REQUIREMENTS
+
+Although this is frontend-only, the website must feel interactive and complete.
+
+Implement:
+
+1. Fully working React Router navigation.
+2. Functional service dropdown.
+3. Responsive mobile menu.
+4. Appointment form with validation.
+5. Functional FAQ accordions.
+6. Tabs or filters wherever relevant.
+7. Smooth scrolling for internal section links.
+8. Active navigation states.
+9. Back-to-top button.
+10. Functional telephone links using `tel:`.
+11. Functional email links using `mailto:`.
+12. WhatsApp contact links using the proper WhatsApp URL structure.
+13. Hover states for service cards and CTA buttons.
+14. Image hover interactions where appropriate.
+15. Form success and error states.
+16. Responsive layouts across all pages.
+
+Every visible interactive element should have a meaningful action. Do not add buttons that do nothing.
+
+Do not build a fake backend, fake payment gateway, or fake appointment-confirmation system.
+
+---
+
+# 7. TECHNICAL REQUIREMENTS
+
+Use a clean React architecture.
+
+Recommended stack:
+
+- React.js.
+- Vite.
+- TypeScript.
+- React Router.
+- CSS or CSS Modules.
+- Lucide React for icons, if needed.
+
+Avoid unnecessary dependencies.
+
+### Suggested project architecture
+
+```text
+aurelia-dental-website/
+│
+├── public/
+│   ├── images/
+│   │   ├── hero/
+│   │   ├── clinic/
+│   │   ├── services/
+│   │   ├── team/
+│   │   ├── patients/
+│   │   └── technology/
+│   │
+│   └── favicon.svg
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   ├── Button.tsx
+│   │   ├── SectionHeading.tsx
+│   │   ├── ServiceCard.tsx
+│   │   ├── ImageSection.tsx
+│   │   ├── FAQAccordion.tsx
+│   │   └── AppointmentForm.tsx
+│   │
+│   ├── pages/
+│   │   ├── Home.tsx
+│   │   ├── About.tsx
+│   │   ├── Services.tsx
+│   │   ├── DentalImplants.tsx
+│   │   ├── CosmeticDentistry.tsx
+│   │   ├── Orthodontics.tsx
+│   │   ├── GeneralDentistry.tsx
+│   │   ├── PatientResources.tsx
+│   │   └── Contact.tsx
+│   │
+│   ├── data/
+│   │   ├── services.ts
+│   │   ├── navigation.ts
+│   │   └── clinic.ts
+│   │
+│   ├── styles/
+│   │   ├── global.css
+│   │   ├── variables.css
+│   │   └── responsive.css
+│   │
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── index.html
+├── package.json
+├── tsconfig.json
+├── README.md
+└── ...
+```
+
+You may improve this structure if necessary, but maintain a clear separation between pages, reusable components, data, and styles.
+
+---
+
+# 8. RESPONSIVE DESIGN
+
+The website must look professionally designed at:
+
+- Large desktop screens.
+- Standard laptop screens.
+- Tablets.
+- Mobile screens.
+- Small mobile screens.
+
+Do not simply shrink desktop layouts.
+
+For mobile:
+
+- Use properly spaced sections.
+- Ensure readable typography.
+- Make buttons touch-friendly.
+- Use appropriately cropped images.
+- Avoid horizontal scrolling.
+- Keep navigation usable.
+- Stack content logically.
+- Make appointment forms easy to complete.
+
+Test the most important breakpoints.
+
+---
+
+# 9. SEO, PERFORMANCE & ACCESSIBILITY
+
+Implement:
+
+- Unique document titles for every page.
+- Appropriate meta descriptions.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Descriptive image alt text.
+- Accessible forms and labels.
+- Keyboard-accessible dropdowns and accordions.
+- Visible focus states.
+- Good color contrast.
+- Optimized photographs.
+- Lazy-loaded below-the-fold images.
+- Clean URL routes.
+- A custom favicon.
+- Appropriate page metadata.
+
+Do not make unsupported claims about clinic credentials, treatments, or guaranteed results.
+
+---
+
+# 10. CONTENT QUALITY
+
+Write natural, professional website copy specifically for a dental clinic.
+
+The text must sound like it belongs to a real healthcare business.
+
+Avoid:
+- Repeating the same paragraph on every page.
+- Generic marketing statements.
+- Excessive keyword stuffing.
+- Unrealistic claims.
+- Fake reviews presented as genuine.
+- Fake dentist qualifications.
+- Fake awards or certifications.
+- Guaranteed treatment results.
+
+Use editable sample clinic information wherever real business details are unavailable.
+
+Every service should have an appropriately detailed description and a clear patient-oriented CTA.
+
+---
+
+# 11. FINAL DESIGN QUALITY CHECK
+
+Before delivery, review the complete website as a professional UI/UX designer.
+
+Check:
+
+- Does the homepage look premium?
+- Does every page have its own distinct layout?
+- Are the images relevant to each section?
+- Are real dental photographs used throughout?
+- Are service cards visually consistent?
+- Is the navigation easy to use?
+- Are there any broken images?
+- Do all links work?
+- Does the mobile experience look professionally designed?
+- Are any sections repetitive or unnecessarily empty?
+- Are headings, spacing, and typography consistent?
+- Are the forms usable?
+- Does the site look like an actual dental clinic's website rather than an AI-generated demo?
+
+Fix all noticeable visual and functional problems before packaging.
+
+---
+
+# 12. FINAL DELIVERABLE — ZIP PROJECT
+
+This is mandatory.
+
+Deliver a complete ZIP file named:
+
+`aurelia-dental-clinic-website.zip`
+
+The ZIP must contain the actual working project, including:
+
+- All React source files.
+- All nine pages.
+- All reusable components.
+- CSS and styling.
+- Local photographs and assets.
+- Package configuration.
+- Required dependencies.
+- README instructions.
+
+Exclude:
+- `node_modules/`
+- Unnecessary cache files.
+- Temporary development files.
+- Unnecessary build artifacts.
+
+### Local execution
+
+After extracting the ZIP, I should be able to open the project folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
+The website must launch successfully without requiring a backend, database, API key, or paid service.
+
+Include clear instructions in the README explaining how to customize the clinic's name, logo, images, services, address, telephone number, opening hours, and appointment details.
+
+### Final acceptance criteria
+
+Do not declare the project complete until:
+
+1. All nine pages are implemented.
+2. Each page has its intended sections.
+3. Every page is linked through navigation.
+4. All major sections have relevant photographic visuals.
+5. Images load correctly.
+6. Responsive layouts are tested.
+7. Forms and interactive components work on the frontend.
+8. There are no major console errors.
+9. `npm install` works.
+10. `npm run dev` works.
+11. The complete source project is packaged into the requested ZIP.
+
+**Final objective:** Deliver a sophisticated, visually impressive, premium dental clinic website that looks like a real digital product designed by an experienced professional web design agency, with high-quality dental photography, excellent user experience, meaningful content, and clean React architecture.

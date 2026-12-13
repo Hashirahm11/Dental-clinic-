@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Dental Studio",
+  "description": "Aurelia Dental Studio — Modern preventive, restorative, cosmetic, and orthodontic dental care in a calm, patient-centered studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

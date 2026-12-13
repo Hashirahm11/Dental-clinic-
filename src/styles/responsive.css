@@ -1,0 +1,11 @@
+@media (max-width: 767px) {
+  :root {
+    --header-height: 64px;
+  }
+
+  .container-studio,
+  .container-narrow {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
